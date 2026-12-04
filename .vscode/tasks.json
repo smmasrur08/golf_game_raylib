@@ -1,0 +1,17 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Build and Run raylib program",
+            "type": "shell",
+            "command": "clang ${file} -o ${fileDirname}/${fileBasenameNoExtension} $(pkg-config --libs --cflags raylib) && ${fileDirname}/${fileBasenameNoExtension}",
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "problemMatcher": [
+                "$gcc"
+            ]
+        }
+    ]
+}

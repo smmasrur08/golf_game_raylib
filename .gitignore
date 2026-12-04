@@ -1,0 +1,6 @@
+*.o
+*.out
+.DS_Store
+Latest_code
+raylib_demo
+raylib_template
